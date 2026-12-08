@@ -1,0 +1,33 @@
+{
+  "mode": "holdout_2020",
+  "modele": "tcn_autoencoder",
+  "entrainement_effectue": false,
+  "seuil_modifie": false,
+  "seuil": 8.425123893675126,
+  "lignes_csv": 1516948,
+  "fenetres_scorees": 40763,
+  "premier_score": "2020-03-01 05:00:00",
+  "dernier_score": "2020-09-01 03:55:00",
+  "episodes_alerte": 229,
+  "score_max": 1441.3419313031711,
+  "temps_en_alerte_pct": 18.15371783234796,
+  "evaluation_complete_effectuee": true,
+  "metriques_recalculees": {
+    "early_event_recall": "3/4",
+    "early_events_detected": 3,
+    "late_events_detected": 1,
+    "false_alarm_count": 222,
+    "false_alarms_per_day": 1.259152683357118,
+    "lead_time_median_hours": 15.583333333333334,
+    "lead_time_range_hours": [
+      8.083333333333334,
+      17.75
+    ],
+    "alarm_precision": 0.03056768558951965,
+    "time_in_alert_percent": 18.15371783234796,
+    "pr_auc_official_failure_intervals": 0.24185055225671265,
+    "roc_auc_official_failure_intervals": 0.9617951924152051,
+    "normal_exposure_days": 176.30903935185188,
+    "alert_episodes": 229
+  }
+}
