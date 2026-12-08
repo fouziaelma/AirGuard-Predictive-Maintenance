@@ -127,6 +127,28 @@ This repository presents the project architecture, technical documentation, sele
 
 Certain internal components and confidential files are not included.
 
+
+## Acknowledgments and Third-Party Components
+
+AirGuard integrates the MetroGuard anomaly detection
+engine developed by Fırat Yavaş, distributed under
+the MIT License.
+
+The AirGuard project focuses on the integration of
+the anomaly detection engine into an industrial
+maintenance platform, including:
+
+- Industrial data processing and sensor mapping.
+- Configurable threshold-based monitoring.
+- Backend integration and API services.
+- Equipment and alert management.
+- Automated email notifications.
+- Role-based access control and audit logging.
+- Interactive web interface and data visualization.
+
+The original MetroGuard copyright and MIT License
+are preserved in the repository.
+
 ## Author
 
 **Fouzia El Machichi**
