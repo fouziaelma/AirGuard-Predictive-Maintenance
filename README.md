@@ -117,6 +117,61 @@ Alert filtering, monitoring and export functionality.
 
 ![Alert Management](docs/alert_management.png)
 
+
+## Model Performance and Evaluation
+
+AirGuard integrates the pre-trained MetroGuard TCN
+Autoencoder engine, evaluated on the MetroPT-3
+industrial dataset.
+
+### Evaluation Protocol
+
+- Training windows: 5,033
+- Calibration windows: 1,739
+- Testing windows: 40,763
+- Training epochs: 30
+- Random seed: 42
+
+### TCN Autoencoder Performance
+
+| Metric | Result |
+|---|---:|
+| Early Event Recall | 75% (3/4) |
+| Median Lead Time | 15.58 hours |
+| Minimum Lead Time | 8.08 hours |
+| Maximum Lead Time | 17.75 hours |
+| ROC-AUC | 96.18% |
+| PR-AUC | 24.19% |
+| Alarm Precision | 3.06% |
+| False Alarms per Day | 1.26 |
+| Time in Alert | 18.15% |
+| Anomaly Threshold | 8.425 |
+
+### Model Comparison
+
+| Model | Early Recall | ROC-AUC |
+|---|---:|---:|
+| Robust Z-Score | 100% | 92.81% |
+| PCA | 25% | 96.47% |
+| Isolation Forest | 100% | 98.32% |
+| TCN Autoencoder | 75% | 96.18% |
+
+### Evaluation Source and Limitations
+
+These benchmark results originate from the
+MetroGuard ML v1.0.0 evaluation report and are
+not independent AirGuard evaluation results.
+
+The evaluation covers four consolidated air-leak
+events from a single industrial air production unit.
+
+The model is intended for research and academic
+demonstration. It has not been validated for
+production or safety-critical applications.
+
+It does not estimate remaining useful life
+or establish the root cause of failures.
+
 ## Project Status
 
 Academic project — Functional web application.
