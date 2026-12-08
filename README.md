@@ -180,7 +180,7 @@ Academic project — Functional web application.
 
 This repository presents the project architecture, technical documentation, selected source code and application demonstrations.
 
-Certain internal components and confidential files are not included.
+Certain internal components and confidential files are not included. 
 
 
 This repository is a technical portfolio showcasing
