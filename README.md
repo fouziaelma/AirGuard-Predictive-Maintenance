@@ -183,6 +183,18 @@ This repository presents the project architecture, technical documentation, sele
 Certain internal components and confidential files are not included.
 
 
+This repository is a technical portfolio showcasing
+selected AirGuard components, architecture,
+documentation and evaluation results.
+
+It is not a standalone deployment package.
+Some application modules, trained model weights
+and runtime dependencies are intentionally excluded.
+
+The original MetroGuard engine is available at:
+https://github.com/firathdr/metroguard-ml
+
+
 ## Acknowledgments and Third-Party Components
 
 AirGuard integrates the MetroGuard anomaly detection
