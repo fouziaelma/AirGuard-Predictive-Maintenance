@@ -60,13 +60,62 @@ AirGuard integrates two complementary monitoring approaches:
 | Frontend | HTML, CSS, JavaScript |
 | Dataset | MetroPT-3 |
 
+
 ## System Architecture
 
-The platform follows a modular architecture integrating data preprocessing, anomaly detection, backend services, database management and interactive visualization.
+AirGuard follows a modular architecture integrating industrial data processing, anomaly detection, backend services, database management and interactive visualization.
+
+![AirGuard System Architecture](docs/architecture.png)
+
 
 ## Dataset
 
 The project uses the MetroPT-3 industrial dataset, containing historical sensor measurements from an air compressor system.
+
+
+## Application Screenshots
+
+### 1. Monitoring Dashboard
+
+Centralized supervision of equipment, alerts and historical analyses.
+
+![Dashboard](docs/dashboard.png)
+
+### 2. Analysis Methods
+
+Two complementary approaches: threshold-based monitoring and Deep Learning-based anomaly detection.
+
+![Analysis Methods](docs/analysis_methods.png)
+
+### 3. Industrial Sensor Mapping
+
+Recognition and mapping of industrial sensor variables from CSV files.
+
+![Sensor Mapping](docs/sensor_mapping.png)
+
+### 4. Threshold-Based Monitoring
+
+Interactive visualization of industrial time series and configurable thresholds.
+
+![Threshold Monitoring](docs/threshold_monitoring.png)
+
+### 5. TCN Autoencoder Configuration
+
+Configuration of the Deep Learning anomaly detection engine.
+
+![TCN Configuration](docs/tcn_configuration.png)
+
+### 6. Anomaly Detection
+
+Visualization of anomaly scores and detected abnormal episodes.
+
+![Anomaly Detection](docs/anomaly_detection.png)
+
+### 7. Alert Management
+
+Alert filtering, monitoring and export functionality.
+
+![Alert Management](docs/alert_management.png)
 
 ## Project Status
 
